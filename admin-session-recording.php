@@ -3,7 +3,7 @@
  * Plugin Name: Admin Session Recording
  * Plugin URI: https://github.com/TheCodeCompany/admin-session-recording
  * Description: Allows Hotjar and Microsoft Clarity to be enabled within the admin area, with front-end being optional.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Author: The Code Company
  * Author URI: https://thecode.co
  * License: ISC
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define plugin version.
-define( 'ADMIN_SESSION_RECORDING_VERSION', '0.1.0' );
+define( 'ADMIN_SESSION_RECORDING_VERSION', '0.1.1' );
 
 /**
  * Main plugin class.
@@ -339,6 +339,7 @@ class Admin_Session_Recording {
 
 		if ( $should_load ) {
 			$this->output_tracking_scripts( false );
+			return;
 		}
 	}
 
